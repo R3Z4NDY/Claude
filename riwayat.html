@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Risol Enak - Riwayat Pesanan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="brand">Risol Enak</h1>
+
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="layanan.html">Pesan Risol</a></li>
+          <li><a href="riwayat.html" class="active">Riwayat Pesanan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="riwayat-page">
+    <h2 class="section-title">Riwayat Pesanan</h2>
+
+    <div class="riwayat-toolbar">
+      <p id="infoJumlah">Jumlah data: 0</p>
+      <button id="btnHapusSemua" class="btn btn-danger">Hapus Semua</button>
+    </div>
+
+    <p id="emptyState" class="empty-state hidden">Belum ada data pesanan. Silakan pesan terlebih dahulu di halaman Pesan Risol.</p>
+
+    <div class="table-container">
+      <table id="tabelRiwayat">
+        <caption>Daftar pesanan risol yang tersimpan di perangkat ini</caption>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama Pelanggan</th>
+            <th>Produk</th>
+            <th>Jumlah</th>
+            <th>Total Harga</th>
+            <th>Tanggal</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <!-- TODO UAS: tambah kolom tabel di sini -->
+        <tbody id="tbodyRiwayat">
+          <!-- Baris data diisi oleh JavaScript -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Risol Enak. Project UAS Web Design.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
