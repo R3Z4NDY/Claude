@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Risol Enak - Pesan Risol</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="brand">Risol Enak</h1>
+
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="layanan.html" class="active">Pesan Risol</a></li>
+          <li><a href="riwayat.html">Riwayat Pesanan</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <h2 class="section-title" id="formTitle">Form Pemesanan Risol</h2>
+
+    <!-- Area pesan error/sukses -->
+    <div id="formError" class="error-message" role="alert"></div>
+
+    <form id="formPesanan" novalidate>
+
+      <fieldset>
+        <legend>Data Pelanggan</legend>
+
+        <div class="form-group">
+          <label for="nama">Nama Pelanggan</label>
+          <input type="text" id="nama" name="nama" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telepon">Nomor Telepon</label>
+          <input type="tel" id="telepon" name="telepon" required>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <!-- TODO UAS: ubah struktur data di sini bila produk berubah -->
+        <legend>Detail Pesanan</legend>
+
+        <div class="form-group">
+          <label for="produk">Pilih Produk</label>
+          <select id="produk" name="produk" required>
+            <option value="">-- Pilih Produk --</option>
+            <option value="Risol Mayo">Risol Mayo - Rp 5.000</option>
+            <option value="Risol Ayam">Risol Ayam - Rp 4.500</option>
+            <option value="Risol Sayur">Risol Sayur - Rp 4.000</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="jumlah">Jumlah</label>
+          <input type="number" id="jumlah" name="jumlah" min="1" required>
+        </div>
+
+        <div class="form-group">
+          <label for="tanggal">Tanggal Pengambilan</label>
+          <input type="date" id="tanggal" name="tanggal" required>
+        </div>
+
+        <div class="form-group">
+          <label for="metode">Metode Pengambilan</label>
+          <select id="metode" name="metode" required>
+            <option value="">-- Pilih Metode --</option>
+            <option value="Ambil Sendiri">Ambil Sendiri</option>
+            <option value="Diantar">Diantar</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="catatan">Catatan Tambahan</label>
+          <textarea id="catatan" name="catatan" rows="3"></textarea>
+        </div>
+      </fieldset>
+
+      <input type="hidden" id="editId" value="">
+
+      <div class="form-actions">
+        <button type="submit" id="btnSubmit" class="btn btn-primary">Pesan Sekarang</button>
+        <button type="reset" id="btnReset" class="btn btn-outline">Reset</button>
+      </div>
+
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Risol Enak. Project UAS Web Design.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
